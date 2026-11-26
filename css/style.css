@@ -896,6 +896,60 @@ button {
   color: var(--accent-cyan);
 }
 
+/* More Projects on GitHub Banner */
+.more-projects-banner {
+  margin-top: 2.5rem;
+  padding: 1.75rem 2rem;
+  border-radius: var(--border-radius-md);
+  background: linear-gradient(135deg, rgba(16, 23, 38, 0.75) 0%, rgba(23, 32, 54, 0.55) 100%);
+  border: 1px solid var(--bg-card-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.more-projects-content {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 1;
+  min-width: 280px;
+}
+
+.more-projects-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--border-radius-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--bg-card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.more-projects-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.more-projects-desc {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.more-projects-desc strong {
+  color: var(--accent-cyan);
+}
+
 /* ==========================================================================
    Skills & Tech Stack Section
    ========================================================================== */
@@ -1228,5 +1282,16 @@ button {
   .footer-container {
     flex-direction: column;
     text-align: center;
+  }
+
+  .more-projects-banner {
+    padding: 1.5rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .more-projects-banner .btn {
+    width: 100%;
+    justify-content: center;
   }
 }
